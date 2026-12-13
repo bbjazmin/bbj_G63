@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-AMG G 63 | Dream Car</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2308080a'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23ff4da6' stroke-width='3.5'/%3E%3Cpath d='M32 9 L35 30 L52 43 L32 34 L12 43 L29 30 Z' fill='%23ff4da6'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AMG <span>G63</span></div>
+        <ul class="nav-links">
+            <li><a href="#miert-jo">Vezetés</a></li>
+            <li><a href="#reszletek">Kívül-belül</a></li>
+            <li><a href="#adatok">Adatok</a></li>
+            <li><a href="#hangulat">Motorhang</a></li>
+        </ul>
+    </nav>
+
+   <header class="hero">
+        <div class="hero-content">
+            <span class="badge">ÁLOMAUTÓ EDITION</span>
+            <h1>Mercedes-AMG <br><span class="pink-glow">G 63</span></h1>
+            <p>A szögletes, időtlen forma és a full fekete fényezés olyan erőt ad, ami mellett senki sem megy el szó nélkül. Brutális V8-as hang, kényelmes belső és pont annyi csajos kontraszt, amennyitől igazán egyedi.</p>
+            <a href="#miert-jo" class="btn-primary">Miért imádom?</a>
+        </div>
+
+        <div class="hero-image-container">
+            <img src="g63.jpg" alt="Fekete Mercedes-AMG G 63" class="car-slide-in">
+        </div>
+    </header>
+
+    <section id="miert-jo" class="features">
+        <h2>Miért jó vezetni?</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="icon">👑</div>
+                <h3>Királynői kilátás</h3>
+                <p>A magas üléspozíció és a függőleges szélvédő miatt átlátod az egész forgalmat. Kényelmes, magabiztos érzés ülni benne városi dugóban és autópályán is.</p>
+            </div>
+            <div class="card">
+                <div class="icon">🔥</div>
+                <h3>Azonnali V8-as reakció</h3>
+                <p>A kézzel szerelt 4.0 literes V8 biturbó motor azonnal válaszol a gázpedálra. Nem csak gyorsul, hanem a hangjával és a nyomatékával is végig bizserget.</p>
+            </div>
+            <div class="card">
+                <div class="icon">✨</div>
+                <h3>Kontraszt a sötét és a csajos között</h3>
+                <p>Kívül kemény, komoly, koromfekete megjelenés, belül pedig puha bőr, csendes vagy épp dögös zene, és rózsaszínre állított hangulatfények.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reszletek" class="deep-dive">
+        <h2>Még több ok, amiért álomautó</h2>
+        <div class="story-grid">
+            <article class="story-box">
+                <h3> ikonikus sziluett és ajtócsukás</h3>
+                <p>A G-osztály formája évtizedek óta felismerhető: éles vonalak, külső zsanérok, pótkerék hátul és az a jellegzetes, masszív ajtóhang, ami azonnal érezteti, hogy nem egy átlagos kocsiba ülsz be.</p>
+            </article>
+            <article class="story-box">
+                <h3>Esti autózások és hangulatvilágítás</h3>
+                <p>Sötétedés után a fekete kasztni szinte beleolvad az éjszakába, miközben az utastérben a rózsaszín vagy lila fények megteremtik a saját kis privát világodat. Tökéletes egy hosszú, zenés körhöz a városban.</p>
+            </article>
+            <article class="story-box">
+                <h3>Erő, biztonság és kényelem egyben</h3>
+                <p>Ritka, hogy egy autó egyszerre legyen sportosan vad és elképesztően kényelmes. A G 63 pont ezt tudja: ha nyomod neki, megmutatja az erejét, ha meg csak gurulsz, pihentető luxusautóként viselkedik.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="adatok" class="specs">
+        <h2>A számok magukért beszélnek</h2>
+        <div class="specs-container">
+            <div class="spec-box">
+                <span class="number" data-target="585">0</span>
+                <span class="unit">Lóerő</span>
+            </div>
+            <div class="spec-box">
+                <span class="number" data-target="850">0</span>
+                <span class="unit">Nm Nyomaték</span>
+            </div>
+            <div class="spec-box">
+                <span class="number" data-target="4.5">0</span>
+                <span class="unit">mp (0-100 km/h)</span>
+            </div>
+            <div class="spec-box">
+                <span class="number" data-target="4.0">0</span>
+                <span class="unit">L V8 Biturbó</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="hangulat" class="vibe-section">
+        <div class="vibe-card">
+            <h2>Hallgasd meg a V8-as dübörgést</h2>
+            <p>Kapcsold fel a hangerőt, és nyomd meg a gombot az igazi AMG élményért!</p>
+            <button id="engine-btn" class="engine-start">START<br>ENGINE</button>
+            <p id="engine-status" class="status-text">A motor jelenleg áll.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Készült az álomautóm tiszteletére • Mercedes-AMG G 63 Black Edition</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
